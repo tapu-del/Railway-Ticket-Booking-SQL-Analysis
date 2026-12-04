@@ -42,7 +42,4 @@ SELECT t.train_name
 FROM trains t
 LEFT JOIN bookings b ON t.train_id = b.train_id
 WHERE b.booking_id IS NULL;
-(Result: Vande Bharat has zero bookings)
-Reply **DONE** when you have created the files and uploaded them to GitHub! 
-
-Then we are finished with this project. You can rest! 💪
+(Result: Vande Bharat has zero bookings
